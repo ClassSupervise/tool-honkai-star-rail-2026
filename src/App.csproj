@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>tool-honkai-star-rail-2026</AssemblyName>
+  </PropertyGroup>
+</Project>
+# rsay-e73b
