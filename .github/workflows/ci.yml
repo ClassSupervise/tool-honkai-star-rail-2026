@@ -1,0 +1,9 @@
+name: sh-ewwm924c1a
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# up27-048f
