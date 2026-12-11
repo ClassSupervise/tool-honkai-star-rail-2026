@@ -1,0 +1,15 @@
+{
+  "build": "ewwm-924c1a",
+  "stack": [
+    "csharp",
+    "ruby",
+    "bash"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 157,
+  "rev": "9m7q-fec8"
+}
