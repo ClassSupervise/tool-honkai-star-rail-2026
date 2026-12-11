@@ -1,0 +1,5 @@
+# tool-honkai-star-rail-2026 gems (build ewwm-924c1a)
+source "https://rubygems.org"
+
+gem "rspec"
+# gnfz-5fe8
